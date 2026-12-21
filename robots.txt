@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://fernandopiipoo36-hub.github.io/coisinhas/sitemap.xml
